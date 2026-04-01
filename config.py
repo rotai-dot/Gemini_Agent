@@ -1,0 +1,3 @@
+MAX_CHARS = 10000
+MAX_ITERATIONS = 20
+MODEL_NAME = "gemini-2.5-flash"
